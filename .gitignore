@@ -1,0 +1,5 @@
+/target/
+.env*
+/.soho/
+__pycache__/
+/evaluation/node_modules/
